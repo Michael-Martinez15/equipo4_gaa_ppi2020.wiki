@@ -2,6 +2,8 @@
 
 ![](https://github.com/Michael-Martinez15/equipo4_gaa_ppi2020/blob/master/1.jpeg)
 
+![](https://github.com/Michael-Martinez15/equipo4_gaa_ppi2020/blob/master/Mujeres%20Embarazadas.jpeg)
+
 ![](https://github.com/Michael-Martinez15/equipo4_gaa_ppi2020/blob/master/Anderson.jpeg)
 
 ![](https://github.com/Michael-Martinez15/equipo4_gaa_ppi2020/blob/master/Deisy.jpeg)
