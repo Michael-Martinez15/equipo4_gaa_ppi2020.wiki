@@ -8,4 +8,6 @@
 
 ![](https://github.com/Michael-Martinez15/equipo4_gaa_ppi2020/blob/master/Michael.jpeg)
 
+![](https://github.com/Michael-Martinez15/equipo4_gaa_ppi2020/blob/master/Sara.jpeg)
+
 
