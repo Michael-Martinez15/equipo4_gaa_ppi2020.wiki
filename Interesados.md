@@ -2,4 +2,6 @@
 
 ![](https://github.com/Michael-Martinez15/equipo4_gaa_ppi2020/blob/master/1.jpeg)
 
+![](https://github.com/Michael-Martinez15/equipo4_gaa_ppi2020/blob/master/Anderson.jpeg)
+
 
